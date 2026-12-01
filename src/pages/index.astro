@@ -200,13 +200,15 @@ const previewDepartments = departments.slice(0, 5);
     <!-- Blank slot kept for future mission initiatives and research projects -->
   </div>
 
-  <!-- Next Launch Section -->
+  <!-- Upcoming Event Section -->
   <section class="next-launch-section" aria-label="Upcoming Event">
     <div class="content-wrapper">
       <SectionHeading
-        mono="NEXT LAUNCH"
+        mono="UPCOMING EVENT"
         title="Upcoming Event"
-        subtitle="The launchpad is prepped. Count down to our next scheduled celestial observation or mission workshop."
+        subtitle={nextEvent
+          ? `Next up: ${nextEvent.title} (${nextEvent.location}).`
+          : 'Upcoming webinars, sky-watching sessions, and workshops will be posted here.'}
         align="center"
       />
 
@@ -220,7 +222,7 @@ const previewDepartments = departments.slice(0, 5);
 
           <div class="event-brief-box">
             <div class="event-brief-meta">
-              <span class="brief-pill">MISSION READY</span>
+              <span class="brief-pill">{nextEvent.registrationOpen ? 'REGISTRATION OPEN' : 'SCHEDULED'}</span>
               <span class="brief-date">{new Date(nextEvent.date).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}</span>
             </div>
             <h3 class="event-brief-title">{nextEvent.title}</h3>
@@ -318,10 +320,10 @@ const previewDepartments = departments.slice(0, 5);
   <!-- Join CTA Section -->
   <section class="join-cta-section" aria-label="Join Callisto">
     <div class="cta-inner">
-      <div class="cta-badge">CREW RECRUITMENT OPEN</div>
-      <h2 class="cta-heading">Ready to Board?</h2>
+      <div class="cta-badge">MEMBERSHIP OPEN</div>
+      <h2 class="cta-heading">Interested in Joining Callisto?</h2>
       <p class="cta-subtitle">
-        Join the expedition and become part of something extraordinary. We welcome all cadets, researchers, designers, and stargazers.
+        Whether you are completely new to astronomy or already building projects, we welcome CIT students from every department.
       </p>
       <div class="cta-buttons">
         <a href="/join" class="btn-primary cta-btn">
