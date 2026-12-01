@@ -375,9 +375,9 @@ export default function EventExplorer({ initialEvents }: EventExplorerProps): Re
                         loading="lazy"
                         style={{
                           width: '100%',
-                          height: '220px',
-                          objectFit: 'cover',
-                          objectPosition: 'center top',
+                          height: 'auto',
+                          maxHeight: '460px',
+                          objectFit: 'contain',
                           display: 'block',
                         }}
                       />

@@ -186,7 +186,7 @@ const endTimeStr = event.endDate ? formatTime(event.endDate) : null;
 
             <div class="countdown-embed">
               <EventCountdown
-                client:visible
+                client:load
                 targetDate={event.date}
                 eventTitle={event.title}
               />

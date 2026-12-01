@@ -70,7 +70,7 @@ const nextUpcoming = upcomingEvents.length > 0 ? upcomingEvents[0] : null;
         <div class="featured-countdown-wrapper">
           <div class="featured-badge">COUNTDOWN TO NEXT EXPEDITION</div>
           <EventCountdown
-            client:visible
+            client:load
             targetDate={nextUpcoming.date}
             eventTitle={nextUpcoming.title}
           />

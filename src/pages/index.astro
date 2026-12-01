@@ -203,7 +203,7 @@ const previewDepartments = departments.slice(0, 5);
       {nextEvent ? (
         <div class="countdown-container">
           <EventCountdown
-            client:visible
+            client:load
             targetDate={nextEvent.date}
             eventTitle={nextEvent.title}
           />
