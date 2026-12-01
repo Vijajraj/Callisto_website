@@ -551,7 +551,9 @@ export default function EventExplorer({ initialEvents }: EventExplorerProps): Re
                         }}
                       >
                         <span>Register Now</span>
-                        <span>&nearr;</span>
+                        <svg viewBox="0 0 20 20" width="14" height="14" fill="currentColor" aria-hidden="true">
+                          <path d="M11 3a1 1 0 100 2h2.586l-6.293 6.293a1 1 0 101.414 1.414L15 6.414V9a1 1 0 102 0V4a1 1 0 00-1-1h-5z" />
+                        </svg>
                       </a>
                     ) : (
                       <span

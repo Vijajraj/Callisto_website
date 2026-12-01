@@ -84,7 +84,7 @@ export default function EventAnnouncementModal(): React.ReactElement | null {
         <div className="callisto-popup-grid">
           <div className="callisto-popup-poster-col">
             <img
-              src="/events/beyond-orbit-webinar.jpg"
+              src="/beyond-orbit-webinar.jpg"
               alt="Beyond Orbit: Space Law & AI Governance Webinar Poster"
               className="callisto-popup-poster"
             />
@@ -128,7 +128,9 @@ export default function EventAnnouncementModal(): React.ReactElement | null {
                 onClick={() => playTelemetryBeep(960, 0.06)}
               >
                 <span>Register Now</span>
-                <span aria-hidden="true">&nearr;</span>
+                <svg viewBox="0 0 20 20" width="15" height="15" fill="currentColor" aria-hidden="true">
+                  <path d="M11 3a1 1 0 100 2h2.586l-6.293 6.293a1 1 0 101.414 1.414L15 6.414V9a1 1 0 102 0V4a1 1 0 00-1-1h-5z" />
+                </svg>
               </a>
 
               <a
@@ -222,9 +224,9 @@ export default function EventAnnouncementModal(): React.ReactElement | null {
 
         .callisto-popup-poster {
           width: 100%;
-          height: 100%;
-          max-height: 440px;
-          object-fit: cover;
+          height: auto;
+          max-height: 460px;
+          object-fit: contain;
           display: block;
         }
 

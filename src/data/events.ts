@@ -66,7 +66,7 @@ export const events: CallistoEvent[] = [
       'Join Callisto Club at Chennai Institute of Technology for "Beyond Orbit: Space Law & AI Governance" on 3rd December 2026 from 7:00 PM to 8:30 PM IST in Online Mode. Guest speaker Ms. Laura Roschelle from the Federal University of Rio Grande do Norte will examine international space law frameworks, orbital governance, and the role of artificial intelligence in modern space operations.',
     location: 'Online Mode',
     type: 'talk',
-    image: '/events/beyond-orbit-webinar.jpg',
+    image: '/beyond-orbit-webinar.jpg',
     speakers: ['Ms. Laura Roschelle (Federal University of Rio Grande do Norte)'],
     registrationOpen: true,
     registrationUrl: 'https://qrfy.io/ouEUAsHFor',
