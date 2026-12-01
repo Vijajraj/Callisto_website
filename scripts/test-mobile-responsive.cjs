@@ -91,6 +91,7 @@ const componentsToCheck = [
   { file: 'src/components/react/SkyQualityIndex.tsx', name: 'SkyQualityIndex' },
   { file: 'src/components/react/CosmicElevator.tsx', name: 'CosmicElevator' },
   { file: 'src/components/react/CosmicLightDelay.tsx', name: 'CosmicLightDelay' },
+  { file: 'src/components/react/EventAnnouncementModal.tsx', name: 'EventAnnouncementModal' },
   { file: 'src/pages/404.astro', name: 'Custom 404 Page' },
   { file: 'src/styles/global.css', name: 'Global Stylesheet' },
 ];

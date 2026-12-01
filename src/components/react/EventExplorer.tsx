@@ -357,6 +357,32 @@ export default function EventExplorer({ initialEvents }: EventExplorerProps): Re
               >
                 {/* Header: Type Tag & Status */}
                 <div>
+                  {event.image && (
+                    <a
+                      href={`/events/${event.slug}`}
+                      style={{
+                        display: 'block',
+                        marginBottom: '1rem',
+                        borderRadius: 'var(--radius-md)',
+                        overflow: 'hidden',
+                        border: '1px solid color-mix(in srgb, var(--orbit) 30%, transparent)',
+                        backgroundColor: 'var(--void)',
+                      }}
+                    >
+                      <img
+                        src={event.image}
+                        alt={event.title}
+                        loading="lazy"
+                        style={{
+                          width: '100%',
+                          height: '220px',
+                          objectFit: 'cover',
+                          objectPosition: 'center top',
+                          display: 'block',
+                        }}
+                      />
+                    </a>
+                  )}
                   <div
                     style={{
                       display: 'flex',
@@ -479,6 +505,8 @@ export default function EventExplorer({ initialEvents }: EventExplorerProps): Re
                     display: 'flex',
                     justifyContent: 'space-between',
                     alignItems: 'center',
+                    flexWrap: 'wrap',
+                    gap: '0.75rem',
                   }}
                 >
                   <a
@@ -501,15 +529,41 @@ export default function EventExplorer({ initialEvents }: EventExplorerProps): Re
                   </a>
 
                   {event.registrationOpen && !isPast && (
-                    <span
-                      style={{
-                        fontFamily: 'var(--font-mono)',
-                        fontSize: '0.6875rem',
-                        color: 'var(--sol-dust)',
-                      }}
-                    >
-                      {event.capacity ? `${event.capacity} Slots` : 'RSVP Available'}
-                    </span>
+                    event.registrationUrl ? (
+                      <a
+                        href={event.registrationUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        style={{
+                          display: 'inline-flex',
+                          alignItems: 'center',
+                          gap: '0.35rem',
+                          fontFamily: 'var(--font-mono)',
+                          fontSize: '0.75rem',
+                          fontWeight: 700,
+                          textTransform: 'uppercase',
+                          color: '#0b1120',
+                          backgroundColor: '#38bdf8',
+                          padding: '0.4rem 0.85rem',
+                          borderRadius: 'var(--radius-sm)',
+                          textDecoration: 'none',
+                          letterSpacing: '0.05em',
+                        }}
+                      >
+                        <span>Register Now</span>
+                        <span>&nearr;</span>
+                      </a>
+                    ) : (
+                      <span
+                        style={{
+                          fontFamily: 'var(--font-mono)',
+                          fontSize: '0.6875rem',
+                          color: 'var(--sol-dust)',
+                        }}
+                      >
+                        {event.capacity ? `${event.capacity} Slots` : 'RSVP Available'}
+                      </span>
+                    )
                   )}
                 </div>
               </article>

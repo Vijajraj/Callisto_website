@@ -89,9 +89,6 @@ npm run db:seed
 
 # Start the standalone backend REST API server on port 4322
 npm run backend
-
-# Verify and enforce code watermarks across all files
-npm run watermark
 ```
 
 ### 3. Built-In API Endpoints
@@ -118,7 +115,6 @@ cd Callisto_website
 ```bash
 npm install
 ```
-*(Automatically triggers the `postinstall` watermark check)*
 
 ### 4. Start Development Server
 ```bash
@@ -212,17 +208,6 @@ node scripts/test-seo.cjs
 | `/join` | Flight Crew Recruitment | `JoinForm`, department selection |
 | `/contact` | Ground Station Comms Relay | `ContactForm`, priority transmitter |
 | `/404` | Sector 404 Deep-Space Drift | Radar sweep scanner, 6 recovery vectors |
-
----
-
-## Automated Developer Watermark
-
-This codebase features automated watermark enforcement across all lifecycle scripts:
-- **Lead Software Architect & Developer**: **vijayraj.s**
-- **GitHub**: [@Vijajraj](https://github.com/Vijajraj)
-- **Repository**: [https://github.com/Vijajraj/Callisto_website](https://github.com/Vijajraj/Callisto_website)
-
-Every source file (`.ts`, `.tsx`, `.astro`, `.css`, `.cjs`, `.mjs`) automatically receives the official code watermark header on clone, install, dev, and build via `scripts/inject-watermarks.cjs`.
 
 ---
 

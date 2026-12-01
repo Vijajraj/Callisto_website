@@ -61,6 +61,7 @@ export { default as SkyQualityIndex } from './SkyQualityIndex';
 export { default as CosmicElevator } from './CosmicElevator';
 export { default as CosmicLightDelay } from './CosmicLightDelay';
 export { default as TextDecryptor } from './TextDecryptor';
+export { default as EventAnnouncementModal } from './EventAnnouncementModal';
 
 export type { StarfieldProps } from './Starfield';
 export type { FlatModeToggleProps } from './FlatModeToggle';
