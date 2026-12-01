@@ -52,6 +52,10 @@ export interface CallistoEvent {
   capacity?: number;
   registrationOpen: boolean;
   registrationUrl?: string;
+  audience?: string;
+  cost?: string;
+  joiningInstructions?: string;
+  accessibility?: string;
 }
 
 export const events: CallistoEvent[] = [
@@ -70,6 +74,10 @@ export const events: CallistoEvent[] = [
     speakers: ['Ms. Laura Roschelle (Federal University of Rio Grande do Norte)'],
     registrationOpen: true,
     registrationUrl: 'https://qrfy.io/ouEUAsHFor',
+    audience: 'Open to all students, faculty, and beginners interested in space policy or AI',
+    cost: 'Free (Registration required)',
+    joiningInstructions: 'Register using the Register Now link; online session link is shared after registration.',
+    accessibility: 'Live online format accessible from any phone or laptop with internet access.',
   },
 ];
 

@@ -148,12 +148,24 @@ const endTimeStr = event.endDate ? formatTime(event.endDate) : null;
         )}
 
         <section class="section-card" aria-labelledby="overview-heading">
-          <h2 id="overview-heading" class="card-heading">Mission Dossier</h2>
+          <h2 id="overview-heading" class="card-heading">Event Overview</h2>
           <div class="prose">
             <p class="lead-text">{event.description}</p>
             <p>{event.longDescription}</p>
           </div>
         </section>
+
+        {(event.audience || event.cost || event.joiningInstructions || event.accessibility) && (
+          <section class="section-card" aria-labelledby="practical-heading">
+            <h2 id="practical-heading" class="card-heading">Practical Details</h2>
+            <div class="prose">
+              {event.audience && <p><strong>Who can attend:</strong> {event.audience}</p>}
+              {event.cost && <p><strong>Cost:</strong> {event.cost}</p>}
+              {event.joiningInstructions && <p><strong>How to join:</strong> {event.joiningInstructions}</p>}
+              {event.accessibility && <p><strong>Accessibility:</strong> {event.accessibility}</p>}
+            </div>
+          </section>
+        )}
 
         <!-- Speakers List (if any) -->
         {event.speakers && event.speakers.length > 0 && (

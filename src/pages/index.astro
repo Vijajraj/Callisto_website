@@ -42,7 +42,6 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SectionHeading from '../components/SectionHeading.astro';
 import DepartmentCard from '../components/DepartmentCard.astro';
-import CrescentLoader from '../components/react/CrescentLoader';
 import EventCountdown from '../components/react/EventCountdown';
 import SolarSystemOrrery from '../components/react/SolarSystemOrrery';
 import PodcastTransmission from '../components/react/PodcastTransmission';
@@ -57,12 +56,9 @@ const nextEvent = upcomingEvents.length > 0 ? upcomingEvents[0] : null;
 const previewDepartments = departments.slice(0, 5);
 ---
 
-<BaseLayout title="Callisto | Space Expedition & Astronomy Club" description="Embark on an expedition into observational astrophysics, space robotics, and celestial cartography with Callisto Club.">
-  <!-- Act 0 Opening Sequence Overlay -->
-  <CrescentLoader client:load />
-
+<BaseLayout title="Callisto | Astronomy & Astrophysics Club" description="Explore stargazing nights, telescope sessions, webinars, and student space wings with Callisto Club at Chennai Institute of Technology.">
   <!-- Hero Section -->
-  <section class="hero-section" aria-label="Expedition Hero">
+  <section class="hero-section" aria-label="Callisto Club Hero">
     <div class="sol-badge" aria-label={`Mission Sol ${solCount}`}>
       <span class="sol-dot"></span>
       <span class="sol-text">SOL {solCount}</span>
@@ -85,13 +81,13 @@ const previewDepartments = departments.slice(0, 5);
       </p>
 
       <div class="hero-cta-group">
-        <a href="/observatory" class="btn-primary">
-          <img src="/icons/icon-observatory.png" alt="" width="20" height="20" class="btn-page-icon" aria-hidden="true" />
-          <span>Explore Observatory</span>
+        <a href="/events" class="btn-primary">
+          <img src="/icons/icon-calendar.jpg" alt="" width="20" height="20" class="btn-page-icon" aria-hidden="true" style="border-radius: 4px;" />
+          <span>See Upcoming Events</span>
         </a>
-        <a href="/avatar" class="btn-outline">
-          <img src="/icons/icon-suit-lab.png" alt="" width="20" height="20" class="btn-page-icon" aria-hidden="true" />
-          <span>Suit Lab</span>
+        <a href="/join" class="btn-outline">
+          <img src="/icons/icon-crew.png" alt="" width="20" height="20" class="btn-page-icon" aria-hidden="true" />
+          <span>Join the Club</span>
         </a>
       </div>
 
@@ -126,13 +122,13 @@ const previewDepartments = departments.slice(0, 5);
     </a>
   </section>
 
-  <!-- Mission Brief Section -->
+  <!-- What We Do Section (Plain Language) -->
   <section id="mission-brief" class="mission-brief-section">
     <div class="content-wrapper">
       <SectionHeading
-        mono="MISSION BRIEF"
-        title="Why Callisto?"
-        subtitle="Named after the ancient, cratered moon orbiting Jupiter, we are a collective of student astronomers, engineers, and dreamers dedicated to exploring the nocturnal frontier."
+        mono="WHAT WE DO"
+        title="Astronomy &amp; Space, Open to Beginners"
+        subtitle="Callisto is the student astronomy and space science club at Chennai Institute of Technology. No prior experience is required—start by attending an event or joining a team."
         align="center"
       />
 
@@ -141,9 +137,9 @@ const previewDepartments = departments.slice(0, 5);
           <div class="brief-icon" aria-hidden="true">
             <img src="/icons/icon-explore.png" alt="" width="48" height="48" class="brief-icon-img" />
           </div>
-          <h3 class="brief-title">Explore</h3>
+          <h3 class="brief-title">Stargazing &amp; Telescopes</h3>
           <p class="brief-desc">
-            Deploy motorized optical arrays under pristine dark skies. Track lunar occultations, Messier deep-sky objects, and meteor showers through live telescopic sessions.
+            Join campus sky-watching nights and dark-sky trips to spot the Moon, planets, star clusters, and nebulae through club telescopes.
           </p>
         </article>
 
@@ -151,9 +147,9 @@ const previewDepartments = departments.slice(0, 5);
           <div class="brief-icon" aria-hidden="true">
             <img src="/icons/icon-learn.png" alt="" width="48" height="48" class="brief-icon-img" />
           </div>
-          <h3 class="brief-title">Learn</h3>
+          <h3 class="brief-title">Workshops &amp; Webinars</h3>
           <p class="brief-desc">
-            Master photometric light curve reduction, exoplanet transit modeling, and astrophotography stacking. Learn alongside faculty mentors and visiting astrophysicists.
+            Attend beginner-friendly sessions on telescope handling, space law, astrophotography, and astrophysics talks with guest speakers.
           </p>
         </article>
 
@@ -161,11 +157,21 @@ const previewDepartments = departments.slice(0, 5);
           <div class="brief-icon" aria-hidden="true">
             <img src="/icons/icon-connect.png" alt="" width="48" height="48" class="brief-icon-img" />
           </div>
-          <h3 class="brief-title">Connect</h3>
+          <h3 class="brief-title">11 Student Wings</h3>
           <p class="brief-desc">
-            Find your flight crew among 11 interdisciplinary ship wings. Build enduring bonds at stargazing campouts, campus hackathons, and global space symposia.
+            Collaborate with fellow students in astronomy, research, technology, design, content, or event operations—and build real skills together.
           </p>
         </article>
+      </div>
+
+      <div class="beginner-next-step">
+        <p class="beginner-step-text">
+          <strong>New to astronomy?</strong> Start by checking our next session or submitting a quick application—we guide new members from day one.
+        </p>
+        <div class="beginner-step-links">
+          <a href="/events" class="link-secondary">See Upcoming Events &rarr;</a>
+          <a href="/join" class="link-secondary">Join the Club &rarr;</a>
+        </div>
       </div>
     </div>
   </section>
@@ -230,10 +236,10 @@ const previewDepartments = departments.slice(0, 5);
                 </a>
               )}
               <a href={`/events/${nextEvent.slug}`} class="btn-outline">
-                <span>View Mission Dossier</span>
+                <span>Event Details</span>
               </a>
               <a href="/events" class="link-secondary">
-                <span>View All Events &rarr;</span>
+                <span>See Upcoming Events &rarr;</span>
               </a>
             </div>
           </div>
@@ -315,13 +321,13 @@ const previewDepartments = departments.slice(0, 5);
       </p>
       <div class="cta-buttons">
         <a href="/join" class="btn-primary cta-btn">
-          <span>Request Boarding</span>
+          <span>Join the Club</span>
           <svg viewBox="0 0 20 20" width="18" height="18" fill="currentColor" aria-hidden="true">
             <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd" />
           </svg>
         </a>
-        <a href="/about" class="btn-outline cta-btn">
-          <span>Read Mission Charter</span>
+        <a href="/events" class="btn-outline cta-btn">
+          <span>See Upcoming Events</span>
         </a>
       </div>
     </div>
@@ -351,7 +357,7 @@ const previewDepartments = departments.slice(0, 5);
     align-items: center;
     justify-content: center;
     text-align: center;
-    padding: var(--space-3xl) var(--space-md) var(--space-2xl);
+    padding: var(--space-3xl) var(--space-md) 6.5rem;
     overflow: hidden;
   }
 
@@ -577,14 +583,14 @@ const previewDepartments = departments.slice(0, 5);
     justify-content: center;
     gap: 0.5rem;
     margin-top: var(--space-xl);
-    padding: 0.4rem 1.1rem;
-    background: rgba(15, 23, 42, 0.7);
-    border: 1px solid rgba(56, 189, 248, 0.25);
+    padding: 0.45rem 1.1rem;
+    background: rgba(15, 23, 42, 0.8);
+    border: 1px solid rgba(56, 189, 248, 0.3);
     border-radius: var(--radius-full);
     font-family: var(--font-mono);
-    font-size: 0.65rem;
-    letter-spacing: 0.08em;
-    color: var(--starlight);
+    font-size: 0.75rem;
+    letter-spacing: 0.06em;
+    color: var(--star);
     backdrop-filter: blur(8px);
     z-index: 5;
   }
@@ -606,17 +612,72 @@ const previewDepartments = departments.slice(0, 5);
   /* Earth Horizon Glow Arc (FREX Aesthetic) */
   .earth-horizon-glow {
     position: absolute;
-    bottom: -150px;
+    bottom: -200px;
     left: 50%;
     transform: translateX(-50%);
     width: 140vw;
-    height: 300px;
+    height: 280px;
     border-radius: 50%;
-    background: radial-gradient(ellipse at center top, rgba(56, 189, 248, 0.22) 0%, rgba(14, 116, 144, 0.12) 35%, transparent 70%);
+    background: radial-gradient(ellipse at center top, rgba(56, 189, 248, 0.18) 0%, rgba(14, 116, 144, 0.1) 35%, transparent 70%);
     pointer-events: none;
     z-index: 1;
-    border-top: 1px solid rgba(56, 189, 248, 0.35);
-    box-shadow: 0 -20px 60px rgba(56, 189, 248, 0.15);
+    border-top: 1px solid rgba(56, 189, 248, 0.28);
+    box-shadow: 0 -20px 60px rgba(56, 189, 248, 0.12);
+  }
+
+  @media (max-width: 768px) {
+    .hero-section {
+      padding: 4.25rem var(--space-md) var(--space-2xl);
+      min-height: auto;
+    }
+
+    .sol-badge {
+      top: 0.75rem;
+      right: 0.75rem;
+    }
+
+    .hero-tagline {
+      margin-bottom: var(--space-xl);
+    }
+
+    .scroll-indicator {
+      position: static;
+      margin-top: var(--space-xl);
+    }
+
+    .earth-horizon-glow {
+      bottom: -245px;
+      height: 250px;
+      opacity: 0.55;
+    }
+  }
+
+  .beginner-next-step {
+    margin-top: var(--space-xl);
+    padding: var(--space-lg) var(--space-xl);
+    background: color-mix(in srgb, var(--navy) 45%, var(--deep));
+    border: 1px solid color-mix(in srgb, var(--orbit) 30%, transparent);
+    border-radius: var(--radius-md);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-md);
+  }
+
+  .beginner-step-text {
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    color: var(--star);
+    margin: 0;
+    line-height: 1.5;
+  }
+
+  .beginner-step-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-lg);
+    align-items: center;
   }
 
   /* Blank Slot Reserved for Future Mission Roadmaps */

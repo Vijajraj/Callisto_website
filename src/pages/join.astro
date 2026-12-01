@@ -94,16 +94,16 @@ const faqs = [
 ---
 
 <BaseLayout
-  title="Join the Expedition | Callisto Club"
-  description="Board Callisto Club. Submit your boarding application to join our 11 interdisciplinary space wings, dark-sky expeditions, and research cohorts."
+  title="Join the Club | Callisto Club"
+  description="Apply to join Callisto Club at Chennai Institute of Technology. Explore our 11 student wings, stargazing sessions, workshops, and collaborative projects."
 >
   <div class="join-page-container">
     <!-- Header -->
     <header class="join-header">
       <SectionHeading
-        mono="BOARDING APPLICATION"
-        title="Join the Expedition"
-        subtitle="Every great mission needs exceptional crew members. Whether you're a seasoned stargazer or just beginning to look up, there's a place for you aboard."
+        mono="MEMBERSHIP"
+        title="Join the Club"
+        subtitle="Whether you are completely new to astronomy or already building space-tech projects, there is a place for you in Callisto."
         align="center"
       />
     </header>
@@ -130,51 +130,51 @@ const faqs = [
       </div>
     </section>
 
-    <!-- Flight Onboarding Pathway Section (Zero-Barrier) -->
+    <!-- Onboarding Pathway Section (Plain Language) -->
     <section class="pathway-section" aria-labelledby="pathway-heading">
-      <div class="section-badge-center">ONBOARDING PATHWAY</div>
-      <h2 id="pathway-heading" class="pathway-title">From First-Look to Flight Director</h2>
+      <div class="section-badge-center">HOW JOINING WORKS</div>
+      <h2 id="pathway-heading" class="pathway-title">How Onboarding Works</h2>
       <p class="pathway-subtitle">
-        Zero prior aerospace or astronomy experience required. Inspired by collegiate space initiatives worldwide, we train you from optical basics to leading scientific projects.
+        No prior astronomy or technical experience is required. New members start with orientation and grow at their own pace alongside student leads.
       </p>
 
       <div class="pathway-grid">
         <div class="pathway-card">
-          <div class="pathway-phase-tag">PHASE 01 // WEEKS 1-4</div>
-          <h3 class="pathway-card-title">Cadet Orientation</h3>
+          <div class="pathway-phase-tag">STEP 01 // ORIENTATION</div>
+          <h3 class="pathway-card-title">Getting Started</h3>
           <p class="pathway-card-desc">
-            Master night-sky navigation, naked-eye constellation cartography, manual telescope polar alignment, and optical safety under mentor guidance.
+            Attend an introductory meetup, learn basic night-sky navigation and telescope handling, and meet members across our 11 wings.
           </p>
           <div class="pathway-chips">
-            <span class="path-chip">Stellarium</span>
-            <span class="path-chip">Telescope Optics 101</span>
-            <span class="path-chip">Star-Hopping</span>
+            <span class="path-chip">Stargazing Basics</span>
+            <span class="path-chip">Telescope Handling</span>
+            <span class="path-chip">Wing Intro</span>
           </div>
         </div>
 
         <div class="pathway-card featured-pathway">
-          <div class="pathway-phase-tag highlight">PHASE 02 // MONTHS 2-6</div>
-          <h3 class="pathway-card-title">Mission Specialist</h3>
+          <div class="pathway-phase-tag highlight">STEP 02 // COLLABORATION</div>
+          <h3 class="pathway-card-title">Active Wing Member</h3>
           <p class="pathway-card-desc">
-            Deploy with active flight wings. Operate motorized trackers, capture and process astrophotography FITS data, script telemetry pipelines, and co-host StarCast podcasts.
+            Join your chosen wing—astronomy, research, technology, design, content, or events—and contribute to club sessions, workshops, and media.
           </p>
           <div class="pathway-chips">
-            <span class="path-chip">Astrophotography Stacking</span>
-            <span class="path-chip">Python Astropy</span>
-            <span class="path-chip">Field Camps</span>
+            <span class="path-chip">Observation Nights</span>
+            <span class="path-chip">Workshops</span>
+            <span class="path-chip">StarCast &amp; Design</span>
           </div>
         </div>
 
         <div class="pathway-card">
-          <div class="pathway-phase-tag">PHASE 03 // YEAR 2+</div>
-          <h3 class="pathway-card-title">Flight Director &amp; Lead</h3>
+          <div class="pathway-phase-tag">STEP 03 // COORDINATION</div>
+          <h3 class="pathway-card-title">Wing Coordinator</h3>
           <p class="pathway-card-desc">
-            Lead research papers, command high-altitude probe roadmaps, manage department operations, and train incoming cadet cohorts for inter-collegiate conferences.
+            Organize campus events, mentor incoming students, and coordinate club workshops or research initiatives with the core team.
           </p>
           <div class="pathway-chips">
-            <span class="path-chip">Project Architecture</span>
-            <span class="path-chip">Symposia Submissions</span>
-            <span class="path-chip">Cadet Mentorship</span>
+            <span class="path-chip">Event Planning</span>
+            <span class="path-chip">Peer Mentorship</span>
+            <span class="path-chip">Club Initiatives</span>
           </div>
         </div>
       </div>
@@ -184,11 +184,17 @@ const faqs = [
     <section id="application-form" class="form-section" aria-labelledby="form-heading">
       <div class="form-panel">
         <div class="form-header">
-          <span class="manifest-tag">CADET MANIFEST ENROLLMENT</span>
-          <h2 id="form-heading" class="form-title">Flight Crew Application</h2>
+          <span class="manifest-tag">CLUB APPLICATION</span>
+          <h2 id="form-heading" class="form-title">Join the Club</h2>
           <p class="form-subtitle">
-            Fill in your telemetry details below. Applications are reviewed by executive commanders on a rolling basis.
+            Share your contact details and preferred wing below.
           </p>
+        </div>
+
+        <div class="application-confidence-note" role="note" aria-label="Application review and privacy details">
+          <p><strong>Who reviews your application:</strong> Student coordinators and wing leads at CIT Callisto Club.</p>
+          <p><strong>When to expect a reply:</strong> Usually within 3&ndash;5 days via your submitted email or phone number.</p>
+          <p><strong>How your info is used:</strong> Only to contact you about club onboarding, wing placement, and upcoming club sessions.</p>
         </div>
 
         <JoinForm client:visible departments={departmentOptions} />
@@ -422,13 +428,35 @@ const faqs = [
 
   .path-chip {
     font-family: var(--font-mono);
-    font-size: 0.625rem;
+    font-size: 0.75rem;
     font-weight: 600;
-    padding: 0.2rem 0.5rem;
-    background: rgba(30, 41, 59, 0.6);
-    border: 1px solid rgba(148, 163, 184, 0.2);
+    padding: 0.25rem 0.55rem;
+    background: rgba(30, 41, 59, 0.75);
+    border: 1px solid rgba(148, 163, 184, 0.3);
     border-radius: 4px;
-    color: var(--steel);
+    color: var(--star);
+  }
+
+  .application-confidence-note {
+    background: rgba(15, 23, 42, 0.72);
+    border: 1px solid rgba(56, 189, 248, 0.28);
+    border-radius: var(--radius-md);
+    padding: 1rem 1.25rem;
+    margin-bottom: var(--space-xl);
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+
+  .application-confidence-note p {
+    margin: 0;
+    font-size: 0.875rem;
+    line-height: 1.5;
+    color: var(--star);
+  }
+
+  .application-confidence-note strong {
+    color: var(--orbit);
   }
 
   .featured-pathway .path-chip {
