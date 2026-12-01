@@ -49,23 +49,23 @@ const departmentOptions = departments.map((d) => `${d.themedName} (${d.name})`);
 const benefits = [
   {
     icon: '/icons/dept-astronomy.png',
-    title: 'Telescope Array Access',
-    desc: 'Hands-on training and dark-sky field sessions operating motorized computerized Schmidt-Cassegrain optical setups and narrowband filters.',
+    title: 'Stargazing & Sky Sessions',
+    desc: 'Join club sky-watching nights and learn practical night-sky navigation and telescope basics alongside fellow students.',
   },
   {
     icon: '/icons/dept-tech.png',
-    title: 'Research & Data Science',
-    desc: 'Collaborate on exoplanet transit detection, orbital mechanics simulators, and machine-learning reduction of photometric datasets.',
+    title: 'Workshops & Learning',
+    desc: 'Take part in beginner-friendly sessions covering astronomy tools, space law, data analysis, and science communication.',
   },
   {
     icon: '/icons/dept-event.png',
-    title: 'Flagship Expeditions',
-    desc: 'Priority passes to dark-sky camping expeditions, national space hackathons, and guest symposiums with leading astrophysicists.',
+    title: 'Webinars & Guest Talks',
+    desc: 'Connect directly with guest speakers and researchers through live online webinars and campus events.',
   },
   {
     icon: '/icons/dept-general.png',
-    title: 'Cross-Disciplinary Wings',
-    desc: 'Gain real-world leadership across 11 ship modules spanning engineering, visual design, science journalism, and international relations.',
+    title: '11 Student Wings',
+    desc: 'Collaborate across 11 student-run wings spanning astronomy, research, technology, design, content, and event coordination.',
   },
 ];
 
@@ -191,10 +191,11 @@ const faqs = [
           </p>
         </div>
 
-        <div class="application-confidence-note" role="note" aria-label="Application review and privacy details">
-          <p><strong>Who reviews your application:</strong> Student coordinators and wing leads at CIT Callisto Club.</p>
-          <p><strong>When to expect a reply:</strong> Usually within 3&ndash;5 days via your submitted email or phone number.</p>
-          <p><strong>How your info is used:</strong> Only to contact you about club onboarding, wing placement, and upcoming club sessions.</p>
+        <div class="application-confidence-note" role="note" aria-label="Key membership and application details">
+          <p><strong>Who can join:</strong> Any current student at Chennai Institute of Technology (all departments and years).</p>
+          <p><strong>Time commitment &amp; fee:</strong> Free to join; typically 2&ndash;3 hours/week for club sessions and wing activities.</p>
+          <p><strong>Recruitment &amp; review:</strong> Applications are open on a rolling basis and reviewed by Callisto student coordinators, who reach out via your submitted email or phone.</p>
+          <p><strong>How your info is used:</strong> Only for club onboarding, wing placement, and sharing club session updates.</p>
         </div>
 
         <JoinForm client:visible departments={departmentOptions} />

@@ -43,6 +43,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import SectionHeading from '../components/SectionHeading.astro';
 import DepartmentCard from '../components/DepartmentCard.astro';
 import EventCountdown from '../components/react/EventCountdown';
+import EventAnnouncementModal from '../components/react/EventAnnouncementModal';
 import SolarSystemOrrery from '../components/react/SolarSystemOrrery';
 import PodcastTransmission from '../components/react/PodcastTransmission';
 import { departments } from '../data/departments';
@@ -121,6 +122,9 @@ const previewDepartments = departments.slice(0, 5);
       </svg>
     </a>
   </section>
+
+  <!-- In-Flow Upcoming Event Announcement Banner (Never overlaps hero or CTAs) -->
+  <EventAnnouncementModal client:load />
 
   <!-- What We Do Section (Plain Language) -->
   <section id="mission-brief" class="mission-brief-section">
@@ -400,6 +404,9 @@ const previewDepartments = departments.slice(0, 5);
     flex-direction: column;
     align-items: center;
     z-index: 5;
+    background: radial-gradient(ellipse at center, rgba(2, 6, 23, 0.85) 0%, rgba(2, 6, 23, 0.55) 65%, transparent 100%);
+    padding: 1.5rem 2rem;
+    border-radius: 24px;
   }
 
   .hero-logo-frame {
@@ -612,17 +619,18 @@ const previewDepartments = departments.slice(0, 5);
   /* Earth Horizon Glow Arc (FREX Aesthetic) */
   .earth-horizon-glow {
     position: absolute;
-    bottom: -200px;
+    bottom: -245px;
     left: 50%;
     transform: translateX(-50%);
     width: 140vw;
     height: 280px;
     border-radius: 50%;
-    background: radial-gradient(ellipse at center top, rgba(56, 189, 248, 0.18) 0%, rgba(14, 116, 144, 0.1) 35%, transparent 70%);
+    background: radial-gradient(ellipse at center top, rgba(56, 189, 248, 0.14) 0%, rgba(14, 116, 144, 0.08) 35%, transparent 70%);
     pointer-events: none;
     z-index: 1;
-    border-top: 1px solid rgba(56, 189, 248, 0.28);
-    box-shadow: 0 -20px 60px rgba(56, 189, 248, 0.12);
+    border-top: 1px solid rgba(56, 189, 248, 0.22);
+    box-shadow: 0 -20px 60px rgba(56, 189, 248, 0.08);
+    opacity: 0.45;
   }
 
   @media (max-width: 768px) {

@@ -143,14 +143,6 @@ export default function JoinForm({
       newErrors.department = 'Please select a preferred mission department.';
     }
 
-    if (!formData.statementOfIntent.trim()) {
-      newErrors.statementOfIntent =
-        'Please share why you wish to embark with Callisto.';
-    } else if (formData.statementOfIntent.trim().length < 20) {
-      newErrors.statementOfIntent =
-        'Please provide a bit more detail (minimum 20 characters).';
-    }
-
     setErrors(newErrors);
     return Object.keys(newErrors).length === 0;
   };
@@ -581,20 +573,20 @@ export default function JoinForm({
       {/* Why do you want to join Callisto? */}
       <div style={fieldGroupStyle}>
         <label htmlFor="join-statement" style={labelStyle}>
-          Why do you want to join Callisto?{' '}
-          <span style={{ color: 'var(--astrophage)' }}>*</span>
+          What interests you about Callisto?{' '}
+          <span style={{ color: 'var(--steel)', fontSize: '0.8rem' }}>
+            (Optional)
+          </span>
         </label>
         <textarea
           id="join-statement"
           name="statementOfIntent"
-          rows={4}
+          rows={3}
           value={formData.statementOfIntent}
           onChange={handleChange}
-          required
-          aria-required="true"
           aria-invalid={!!errors.statementOfIntent}
           aria-describedby={errors.statementOfIntent ? 'statement-error' : undefined}
-          placeholder="Describe your passion for the cosmos, what you hope to discover, and what motivates you..."
+          placeholder="Tell us what excites you about astronomy or which activities you'd like to try..."
           className="callisto-field-input"
           style={{
             ...inputStyle,
@@ -705,7 +697,7 @@ export default function JoinForm({
                 <circle cx="12" cy="12" r="10" strokeOpacity="0.25" />
                 <path d="M12 2a10 10 0 0 1 10 10" />
               </svg>
-              <span>Verifying Telemetry...</span>
+              <span>Submitting Application...</span>
             </>
           ) : (
             <>
@@ -725,7 +717,7 @@ export default function JoinForm({
                 <path d="M6.5 14.5L2.5 16l1.5-4" />
                 <circle cx="12.5" cy="8.5" r="1.5" fill="currentColor" />
               </svg>
-              <span>Request Boarding</span>
+              <span>Submit Application</span>
             </>
           )}
         </button>

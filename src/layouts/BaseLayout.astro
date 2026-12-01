@@ -15,7 +15,6 @@ import Navigation from '../components/Navigation.astro';
 import Footer from '../components/Footer.astro';
 import SoundHud from '../components/react/SoundHud';
 import Starfield from '../components/react/Starfield';
-import EventAnnouncementModal from '../components/react/EventAnnouncementModal';
 
 interface Props {
   title: string;
@@ -127,7 +126,6 @@ const ogImageUrl = ogImage
     <Footer />
 
     <SoundHud client:load transition:persist />
-    <EventAnnouncementModal client:load />
   </body>
 </html>
 
